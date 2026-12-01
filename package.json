@@ -1,7 +1,7 @@
 {
     "name": "voxel-world",
     "version": "1.0.0",
-    "description": "First-person procedural voxel planet wilderness explorer.",
+    "description": "A first-person procedural voxel planet wilderness explorer.",
     "license": "MIT",
     "private": true,
     "type": "module",
