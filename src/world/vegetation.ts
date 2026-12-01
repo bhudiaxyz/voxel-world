@@ -1219,7 +1219,7 @@ export function scatterVegetation(world: any, rng: any) {
     /** -1..1, feature size ~90 blocks: which parts of the map are woodland. */
     const grove = (x: any, z: any) => fbm2(N_GROVE, x * 0.0115, z * 0.0115, 3);
     // Species picks and species builders draw from their own stream, so adding
-    // or retuning a species never moves the rest of the world (DESIGN.md,
+    // or retuning a species never moves the rest of the world (CONTRIBUTING.md,
     // Determinism). The shared rng still decides *where* a tree goes.
     const speciesRng = makeRng(0x5bec ^ S);
     /** 0..1, drives blossom hue by region so a stand reads as one species. */

@@ -1,6 +1,6 @@
 # Voxel World
 
-A first-person explorer for a procedurally generated spherical voxel world (Three.js + TypeScript + Vite). Walk, drone, or fly across an archipelago of continents connected by bridges, exploring terraced terrain, rivers, blossom trees, a companion dog, and a real-time day/night cycle with animated aurora. The world bends away from you at the horizon — a Mario-Galaxy-style curve applied entirely on the GPU.
+A First-person procedural voxel planet wilderness explorer of a procedurally generated spherical-like voxel world (Three.js + TypeScript + Vite). Walk, drone, or fly across an archipelago of continents connected by bridges, exploring terraced terrain, rivers, blossom trees, a companion dog, and a real-time day/night cycle with animated aurora. The world bends away from you at the horizon — a Mario-Galaxy-style curve applied entirely on the GPU.
 
 Inspired by **Verdant** [https://github.com/xikhar/verdant] and **Petalfell** [https://github.com/xikhar/voxel-game-original], along with aspects of **Beyond Fable** [https://github.com/xikhar/beyond-fable].
 
@@ -25,7 +25,7 @@ Inspired by **Verdant** [https://github.com/xikhar/verdant] and **Petalfell** [h
 - **Real wave geometry** — the water plane has true vertex displacement driven by the same analytic wave field as the surface normal, so crests cast light consistently.
 - **Seeded worlds** — the seed word is always visible in the URL (`?seed=word`). Share a URL to share an exact world; generate a new one from the pause menu.
 
-For architecture and implementation details, see [DESIGN.md](DESIGN.md).
+For architecture and implementation details, see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Run
 
@@ -36,7 +36,7 @@ npm install
 npm run dev
 ```
 
-Open [http://localhost:5180/voxel-world](http://localhost:5180/voxel-world). First load generates the world — give it a few seconds.
+Open [http://localhost:5170/voxel-world/](http://localhost:5170/voxel-world/). First load generates the world — give it a few seconds.
 
 ```bash
 npm run build     # production bundle → dist/

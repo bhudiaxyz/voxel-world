@@ -35,7 +35,7 @@ Developer reference: how the code is organised, the approach each subsystem take
 | ---------- | ---------------------------------------------------------------------------------------------------------------------- |
 | Three.js   | `^0.185` — **WebGL2 only** (WebGL1 support was removed in r163). `WebGLRenderer` + `three/examples/jsm` postprocessing |
 | TypeScript | `^5.9`; `tsc --noEmit` type-checks, Vite transpiles                                                                    |
-| Vite       | `^8`; `npm run dev` serves on port 5180, `npm run build` = typecheck + bundle to `dist/`                               |
+| Vite       | `^8`; `npm run dev` serves on port 5170 (the script overrides `vite.config.ts`), `npm run build` = typecheck + bundle to `dist/`                               |
 | nipplejs   | `^1.0`; virtual joystick on touch devices                                                                              |
 | Prettier   | 4-space indent, 120 columns, single quotes (`.prettierrc`); `package-lock.json` is ignored (`.prettierignore`)         |
 

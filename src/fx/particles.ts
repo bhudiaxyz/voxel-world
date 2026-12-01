@@ -276,7 +276,7 @@ export function createParticles(worldSize: any, rng: any, maxCount = 1110) {
      * A field centred on the camera in all three axes. The buffers hold the
      * tier's full count; `instanceCount` scales with intensity, so clear skies
      * draw nothing at all. Own RNG stream: adding weather must not move a
-     * single petal (see DESIGN.md, Determinism). */
+     * single petal (see CONTRIBUTING.md, Determinism). */
     const wRng = makeRng(0x7a1e);
     const rainCol = [new THREE.Color(0.78, 0.84, 0.95)];
     const snowCol = [new THREE.Color(0.96, 0.97, 1.0)];
